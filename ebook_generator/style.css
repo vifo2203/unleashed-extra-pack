@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap');
+
+body {
+    font-family: 'Merriweather', serif;
+    line-height: 1.6;
+    margin: 2em;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+p {
+    text-indent: 1.5em;
+    margin-top: 0;
+    margin-bottom: 1em;
+    text-align: justify;
+}
+
+.ornament {
+    text-align: center;
+    margin: 2em 0;
+}
+
+.ornament img {
+    width: 50px;
+    height: auto;
+}

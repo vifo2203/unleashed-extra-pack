@@ -1,0 +1,9 @@
+Dies ist der erste Absatz des ersten Kapitels. Es ist ein einfacher Text, um die Funktionalität des E-Book-Generators zu testen.
+
+Dies ist der zweite Absatz. Wir werden sehen, wie der Zeilenumbruch und die Absätze im endgültigen E-Book aussehen.
+
+---
+
+Dies ist das zweite Kapitel. Es beginnt nach dem Trennzeichen.
+
+Ich hoffe, dieses Kapitel wird auch gut formatiert sein. Mal sehen, was passiert.
